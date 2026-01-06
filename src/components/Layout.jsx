@@ -121,7 +121,7 @@ function Layout({ children }) {
       </main>
 
       {/* Footer */}
-      <footer className="bg-[var(--speaky-blue)] text-white mt-auto">
+      <footer className="bg-[var(--color-speaky-blue)] text-white mt-auto">
         <div className="container-wide px-4 py-12">
           <div className="grid md:grid-cols-4 gap-8">
             {/* Brand Column */}
@@ -178,8 +178,8 @@ function Layout({ children }) {
               © {new Date().getFullYear()} SpeakEU. Made with care for European democracy.
             </p>
             <div className="flex gap-4 text-sm">
-              <a href="#" className="text-white/50 hover:text-white transition-colors">Privacy Policy</a>
-              <a href="#" className="text-white/50 hover:text-white transition-colors">Terms of Service</a>
+              <Link to="/privacy" className="text-white/50 hover:text-white transition-colors">Privacy Policy</Link>
+              <Link to="/terms" className="text-white/50 hover:text-white transition-colors">Terms of Service</Link>
             </div>
           </div>
         </div>
