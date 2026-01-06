@@ -27,15 +27,15 @@ const teamMembers = [
   {
     name: 'Lorena Martín',
     role: 'NLP & AI Interaction Design Lead',
-    bio: 'PhD in Computational Linguistics from Stanford University. Former European Parliament staff. Expert in language processing and multilingual systems across all 24 EU languages.',
+    bio: 'PhD in Computational Linguistics from Stanford University. Former European Parliament staff. Expert in language processing and multilingual systems.',
     badges: ['Stanford PhD', 'NLP Expert'],
     color: 'gold'
   },
   {
-    name: 'Will Rowan',
+    name: 'Dr Will Rowan',
     role: 'Technical Lead & Advisory',
-    bio: 'Researcher in Computer Vision and Postdoctoral Fellow at the University of York. Leads technical development, Gen-AI integration, and platform architecture.',
-    badges: ['AI/ML Expert', 'Technical Lead'],
+    bio: 'PhD in Computer Vision and AI from the University of York, where he continues as a Postdoctoral Research Fellow. Specialist in machine learning, neural networks, and scalable AI systems. Leads technical architecture, Gen-AI integration, and platform development.',
+    badges: ['PhD AI/ML', 'Technical Lead'],
     color: 'blue'
   },
   {
@@ -132,10 +132,10 @@ function AboutPage() {
               transition={{ duration: 0.6, delay: 0.2 }}
               className="relative"
             >
-              <div className="card bg-gradient-to-br from-[var(--speaky-blue)] to-[var(--speaky-blue-dark)] text-white p-8">
+              <div className="rounded-2xl p-8 shadow-lg" style={{ background: 'linear-gradient(135deg, var(--color-speaky-blue) 0%, var(--color-speaky-blue-dark) 100%)' }}>
                 <div className="flex items-center gap-3 mb-6">
                   <SpeakyMascot size={48} variant="light" />
-                  <span className="text-2xl font-bold" style={{ fontFamily: 'Fraunces, serif' }}>The Power of Complaining</span>
+                  <span className="text-2xl font-bold text-white" style={{ fontFamily: 'Fraunces, serif' }}>The Power of Complaining</span>
                 </div>
                 <p className="text-white/90 text-lg mb-6">
                   We embrace complaining as a legitimate and powerful democratic act.
@@ -144,7 +144,7 @@ function AboutPage() {
                 </p>
                 <blockquote className="border-l-4 border-[var(--speaky-gold)] pl-4 italic text-white/80">
                   "Lobbying works — also for civic purposes."
-                  <cite className="block mt-2 not-italic text-sm">— The Good Lobby</cite>
+                  <cite className="block mt-2 not-italic text-sm text-white/70">— The Good Lobby</cite>
                 </blockquote>
               </div>
             </motion.div>

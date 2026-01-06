@@ -120,6 +120,25 @@ function DemoPage() {
       <div className="organic-blob organic-blob-gold w-[400px] h-[400px] bottom-0 -left-40 animate-pulse-soft opacity-20" />
 
       <div className="container-narrow px-4 py-12 relative z-10">
+        {/* Alpha Disclaimer */}
+        <motion.div
+          className="mb-8 p-4 rounded-xl border-2 border-[var(--speaky-gold)]/30 bg-[var(--speaky-gold)]/5"
+          initial={{ opacity: 0, y: -10 }}
+          animate={{ opacity: 1, y: 0 }}
+        >
+          <div className="flex items-start gap-3">
+            <span className="text-2xl">🧪</span>
+            <div>
+              <p className="font-semibold text-[var(--speaky-gold-dark)]">Alpha Demo</p>
+              <p className="text-sm text-gray-600">
+                This is a mock-up demonstration of SpeakEU as part of our alpha version.
+                Responses are pre-scripted to showcase the platform's potential.
+                The full AI-powered experience is coming soon.
+              </p>
+            </div>
+          </div>
+        </motion.div>
+
         {/* Header */}
         <motion.div
           className="text-center mb-12"

@@ -170,8 +170,8 @@ function HowItWorksPage() {
 
                 {/* Content card */}
                 <div className={`flex-grow md:w-[calc(50%-4rem)] ${index % 2 === 0 ? 'md:pr-8' : 'md:pl-8'}`}>
-                  <div className="card">
-                    <div className="flex items-center gap-3 mb-3">
+                  <div className="card md:mt-4">
+                    <div className="flex flex-wrap items-center gap-3 mb-3">
                       <span className="badge badge-teal">Step {item.step}</span>
                       <h3 className="text-xl font-semibold">{item.title}</h3>
                     </div>
